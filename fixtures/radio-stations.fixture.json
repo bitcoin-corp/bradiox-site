@@ -1,0 +1,78 @@
+{
+  "_fixture": "FIXTURE ONLY: not live data. stations-feed.js uses this file only with ?fixture=1, or when the real feed (/api/radio/stations) is missing on localhost. Times are moved to the present on load and each track loops. Shape = the proposed GET https://radio.scammerscartel.com/api/radio/stations.",
+  "v": 1,
+  "now": 1796234830000,
+  "stations": [
+    {
+      "id": "cartel",
+      "name": "CARTEL RADIO",
+      "tagline": "Boom bap. The Cartel's albums: BATTLE ARENA, SCAM CITY and the grudge matches.",
+      "art": "https://radio.scammerscartel.com/covers/album-battle-arena.webp",
+      "accent": "#ffcf3d",
+      "page_url": "https://radio.scammerscartel.com/cartel",
+      "now_playing": { "title": "Scammers Cartel (The Anthem)", "artist": "Scammers Cartel", "art": "https://radio.scammerscartel.com/covers/album-battle-arena.webp", "audio_url": "https://radio.scammerscartel.com/audio/anthem.m4a", "started_at": 1796234770000, "duration_ms": 196000 },
+      "next": { "title": "Rug Pull", "artist": "Scammers Cartel", "starts_at": 1796234966000 }
+    },
+    {
+      "id": "soon",
+      "name": "SOON FM",
+      "tagline": "The parody hits, with the hosts, the news and the ads. Coming SOON to a radio near you.",
+      "art": "https://radio.scammerscartel.com/covers/album-soon-fm.webp",
+      "accent": "#ff4fc1",
+      "page_url": "https://radio.scammerscartel.com/soon",
+      "now_playing": { "title": "Laser Eyes", "artist": "SOON FM", "art": "https://radio.scammerscartel.com/covers/album-soon-fm.webp", "audio_url": "https://radio.scammerscartel.com/audio/soon-fm/laser-eyes.m4a", "started_at": 1796234700000, "duration_ms": 214000 },
+      "next": { "title": "Have Fun Staying Poor", "artist": "SOON FM", "starts_at": 1796234914000 }
+    },
+    {
+      "id": "npgx",
+      "name": "NPGX RADIO",
+      "tagline": "Rock, metal, thrash, punk. The NPGX albums, then TERRORNODE FM's block.",
+      "art": "https://radio.scammerscartel.com/covers/album-npgx.webp",
+      "accent": "#ff2fd0",
+      "page_url": "https://radio.scammerscartel.com/npgx",
+      "now_playing": { "title": "Tokyo Gutter Queen", "artist": "NPGX", "art": "https://radio.scammerscartel.com/covers/album-npgx.webp", "audio_url": "https://radio.scammerscartel.com/audio/npg-radio/npgx/tokyo-gutter-queen.m4a", "started_at": 1796234790000, "duration_ms": 192360 },
+      "next": { "title": "Blade Girl", "artist": "NPGX", "starts_at": 1796234982360 }
+    },
+    {
+      "id": "musical",
+      "name": "SATOSHI! – THE MUSICAL",
+      "tagline": "The show's songs in running order, the encore last.",
+      "art": "https://radio.scammerscartel.com/covers/album-musical-act-one.webp",
+      "accent": "#ffcf3d",
+      "page_url": "https://radio.scammerscartel.com/musical",
+      "now_playing": { "title": "SATOSHI! (Overture and Opening)", "artist": "SATOSHI! – The Musical", "art": "https://radio.scammerscartel.com/covers/album-musical-act-one.webp", "audio_url": "https://radio.scammerscartel.com/audio/soon-fm/satoshi-overture.m4a", "started_at": 1796234810000, "duration_ms": 54440 },
+      "next": { "title": "A Boy from Brisbane", "artist": "SATOSHI! – The Musical", "starts_at": 1796234864440 }
+    },
+    {
+      "id": "vexvoid",
+      "name": "VEXVOID RADIO",
+      "tagline": "VexVoid's records, dark and slow, for the underground.",
+      "art": "https://radio.scammerscartel.com/studios/vexvoid/vexvoid-icon.png",
+      "accent": "#d8e1ea",
+      "page_url": "https://radio.scammerscartel.com/vexvoid",
+      "now_playing": { "title": "Four Ton Shadow", "artist": "VexVoid", "art": "https://radio.scammerscartel.com/studios/vexvoid/vexvoid-icon.png", "audio_url": "https://radio.scammerscartel.com/audio/vexvoid-radio/four-ton-shadow.m4a", "started_at": 1796234760000, "duration_ms": 144840 },
+      "next": { "title": "Echoes in the Dust", "artist": "VexVoid", "starts_at": 1796234904840 }
+    },
+    {
+      "id": "treechat",
+      "name": "TREECHAT RADIO",
+      "tagline": "Treechat's live radio: the posts with the most sats on them.",
+      "art": "https://radio.scammerscartel.com/brand/treechat/mark.svg",
+      "accent": "#a596ff",
+      "page_url": "https://radio.scammerscartel.com/treechat",
+      "now_playing": { "title": "Treechat radio pick", "artist": "SickKevi", "art": "https://radio.scammerscartel.com/brand/treechat/mark.svg", "audio_url": "https://media.treechat.com/0qejobegughzk9bws74lgdr1xsqi", "started_at": 1796234740266, "duration_ms": 187768 },
+      "next": null
+    },
+    {
+      "id": "fixture-hidden",
+      "name": "HIDDEN TEST STATION",
+      "tagline": "offsite is false, so bRadioX must not show this one.",
+      "art": "https://radio.scammerscartel.com/covers/album-npgx.webp",
+      "accent": "#ff0000",
+      "page_url": "https://radio.scammerscartel.com/",
+      "offsite": false,
+      "now_playing": { "title": "Should not appear", "artist": "Test", "art": "", "audio_url": "https://radio.scammerscartel.com/audio/anthem.m4a", "started_at": 1796234770000, "duration_ms": 196000 },
+      "next": null
+    }
+  ]
+}

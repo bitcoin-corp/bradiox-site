@@ -1,5 +1,11 @@
 {
   "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/radio/stations",
+      "destination": "https://radio.scammerscartel.com/api/radio/stations"
+    }
+  ],
   "headers": [
     {
       "source": "/.well-known/bwalletx-theme.json",
@@ -15,6 +21,24 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=300"
+        }
+      ]
+    },
+    {
+      "source": "/api/radio/stations",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    },
+    {
+      "source": "/fixtures/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     }
